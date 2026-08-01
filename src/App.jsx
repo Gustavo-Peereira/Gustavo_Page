@@ -1,44 +1,63 @@
 import './App.css'
+import Main from './assets/main-content.jsx';
 function Header() {
   return (
     <header>
       <a href="#" id="headertxt">Gustavo Pereira</a>
       <nav className="nav-list">
         <ul className="ul-list">
-          <li><a href="#Home">Home</a></li>
-          <li><a href="#AboutMe">Sobre</a></li>
-          <li><a href="#Main">Projetos</a></li>
-          <li><a href="#Footer">Contato</a></li>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Sobre</a></li>
+          <li><a href="#">Projetos</a></li>
+          <li><a href="#">Contato</a></li>
         </ul>
       </nav>
     </header>
   );
 }
 function Home(){
-  return (
-    <section className="home">
-      <h2>Bem-vindo à nossa página</h2>
-      <p>Esta é a página inicial da nossa aplicação.</p>
+  return <div className="home">
+    <section className="home-content">
+      <h1>Gustavo Pereira Developer</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+        </p>
+    </section> 
+    <section className="home-image">  
+      <img src={'./assets/home-image.png'} alt="Home image" />
     </section>
-    
-  );
+  </div>
+}
+function AboutContent({title, text}){
+  return <div className="about-content-item">
+  <h3>{title}</h3>
+  <p>{text}</p>
+  </div>
 }
 function AboutMe(){
-  return (
+  return <>
     <section className="about">
-      <h2>Sobre nós</h2>
-      <p>Esta é a página sobre nós.</p>
+      <h2>Sobre mim</h2>
+      <div className="about-content">
+        <AboutContent title="Sobre mim" text="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          " />
+        <AboutContent title="Sobre mim" text="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          " />
+        <AboutContent title="Sobre mim" text="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+          " />
+      </div>
     </section>
-  );
-}
-function Main() {
-  return (
-    <>
-    <section className="main">
-    </section>
+
     </>
-  );
 }
+
 function Footer(){
   return (
     <footer>
@@ -49,9 +68,11 @@ function Footer(){
 function App(){
   return (
     <>
+    <div className="inicio-container">
     <Header />
     <Home />
     <AboutMe />
+    </div>
     <Main />
     <Footer />
     </>
