@@ -1,5 +1,5 @@
 import './App.css'
-import Main from './assets/main-content.jsx';
+import Main from './main/main-content.jsx';
 function Header() {
   return (
     <header>
@@ -18,14 +18,14 @@ function Header() {
 function Home(){
   return <div className="home">
     <section className="home-content">
+      <div className="home-text">
       <h1>Gustavo Pereira Developer</h1>
       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
         </p>
-    </section> 
-    <section className="home-image">  
-      <img src={'./assets/home-image.png'} alt="Home image" />
+        </div>
+        <img className="home-image" src={'./src/assets/Foto_perfil.jpeg'} alt="Home image" />
     </section>
   </div>
 }
