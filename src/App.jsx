@@ -3,7 +3,9 @@ import Main from './main/main-content.jsx';
 function Header() {
   return (
     <header>
-      <a href="#" id="headertxt">Gustavo Pereira</a>
+      <section className="header-content">
+      <a href="#" className="headertxt" >Gustavo Pereira</a>
+      </section>
       <nav className="nav-list">
         <ul className="ul-list">
           <li><a href="#">Home</a></li>
@@ -23,12 +25,19 @@ function Home(){
       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+        </p><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
         </p>
+
         </div>
         <img className="home-image" src={'./src/assets/Foto_perfil.jpeg'} alt="Home image" />
     </section>
   </div>
 }
+
+
+
 function AboutContent({title, text}){
   return <div className="about-content-item">
   <h3>{title}</h3>
@@ -38,9 +47,14 @@ function AboutContent({title, text}){
 function AboutMe(){
   return <>
     <section className="about">
+      <div className="about-title">
+        <hr />
+        <div className="div-about-h2">
       <h2>Sobre mim</h2>
+      </div>
+      </div>
       <div className="about-content">
-        <AboutContent title="Sobre mim" text="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+        <AboutContent  title="Sobre mim" text="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
           " />

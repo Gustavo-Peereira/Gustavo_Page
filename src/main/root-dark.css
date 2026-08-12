@@ -1,0 +1,16 @@
+:root {
+    --text: #6b6375;
+    --text-h: #08060d;
+    --font-h: 'Jacquarda Bastarda 9', cursive;
+    --title-h: #80bc96;
+    --bg: #ffffff;
+    --background-main: #0b4462;
+    --blue: #A6C4EE;
+    --blue-dark:#237baa;
+    --Orange: #ff9a52;
+
+    --border: #e5e4e7;
+    --code-bg: #f4f3ec;
+    --accent: #aa3bff;
+    --accent-bg: rgba(170, 59, 255, 0.1);
+}
