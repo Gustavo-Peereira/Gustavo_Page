@@ -1,5 +1,8 @@
 import './App.css'
 import Main from './main/main-content.jsx';
+import Foto_perfil from './assets/Foto_perfil.jpeg';
+import { useEffect, useRef } from 'react';
+
 function Header() {
   return (
     <header>
@@ -17,9 +20,24 @@ function Header() {
     </header>
   );
 }
+
 function Home(){
+  const contentRef = useRef(null);
+  useEffect(() => {
+    const header = document.querySelector('header');
+    const content = contentRef.current;
+    if (!header || !content) return;
+
+    const updateOffset = () => {
+      content.style.marginTop = `${header.offsetHeight}px`;
+    };
+    updateOffset();
+    window.addEventListener('resize', updateOffset);
+    return () => window.removeEventListener('resize', updateOffset);
+  }, []);
+
   return <div className="home">
-    <section className="home-content">
+    <section ref={contentRef} className="home-content">
       <div className="home-text">
       <h1>Gustavo Pereira Developer</h1>
       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
@@ -31,12 +49,10 @@ function Home(){
         </p>
 
         </div>
-        <img className="home-image" src={'./src/assets/Foto_perfil.jpeg'} alt="Home image" />
+        <img className="home-image" src={Foto_perfil} alt="Home image" />
     </section>
   </div>
 }
-
-
 
 function AboutContent({title, text}){
   return <div className="about-content-item">
@@ -44,6 +60,7 @@ function AboutContent({title, text}){
   <p>{text}</p>
   </div>
 }
+
 function AboutMe(){
   return <>
     <section className="about">
@@ -79,17 +96,17 @@ function Footer(){
     </footer>
   );
 }
+
 function App(){
   return (
-    <>
-    <div className="inicio-container">
+    <>    
     <Header />
     <Home />
     <AboutMe />
-    </div>
     <Main />
     <Footer />
     </>
   );
 }
+
 export default App;
