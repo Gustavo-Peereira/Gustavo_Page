@@ -92,7 +92,16 @@ function AboutMe(){
 function Footer(){
   return (
     <footer>
-      <p>Copyright 2026 Minha Página</p>
+      <div className="footer-content">
+        <a href="https://www.linkedin.com/in/gustavo-pereira-de-souza-b5bb70289/" className="footer-link">LinkedIn</a>
+        <a href="https://github.com/Gustavo-Peereira" className="footer-link">GitHub</a>
+       
+        <a href="mailto:gupesouza0@gmail.com" className="footer-link">Email</a>
+        <a href="tel:+5511961301939" className="footer-link">Telefone</a>
+      </div>
+      <div className="footer-copyright">
+        <p>Copyright 2026 Minha Página</p>
+      </div>
     </footer>
   );
 }

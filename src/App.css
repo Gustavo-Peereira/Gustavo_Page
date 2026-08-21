@@ -279,3 +279,45 @@ header {
   from { opacity: 0; transform: translateX(-40px); }
   to   { opacity: 1; transform: translateX(0); }
 }
+
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+.footer-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+    justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+.footer-link {
+  text-decoration: none;
+  color: var(--text-h);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.footer-link:hover {
+  cursor: pointer;
+  color: var(--text-h);
+  text-decoration: underline;
+}
+.footer-copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+.footer-copyright p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
